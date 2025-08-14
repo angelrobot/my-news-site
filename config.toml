@@ -1,0 +1,4 @@
+baseURL = "https://<your-site>.vercel.app/"
+languageCode = "ja"
+title = "世界ニュースまとめ"
+theme = "ananke"
